@@ -66,3 +66,7 @@ cargo run --release
 | `src/windisk.rs` | Win32 原生磁盘/卷/恢复分区枚举（`DeviceIoControl`、卷 GUID、`FindFirstVolume`）与 ISO 挂载 |
 | `src/cmd.rs` | 带超时的外部命令执行（读取线程不阻塞）、输出编码解码（UTF-8/GBK） |
 | `src/sys.rs` | 少量 Win32 FFI：管理员判断、UAC 提权、逻辑盘符、本地时间 |
+
+## 引用文章
+
+https://www.sysgeek.cn/recreate-recovery-partition-windows/
