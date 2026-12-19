@@ -1,0 +1,25 @@
+[package]
+name = "winre-fix"
+version = "0.1.0"
+edition = "2024"
+description = "Windows 恢复环境 (WinRE) 检查与修复工具"
+
+[dependencies]
+eframe = "0.38.1"
+egui = "0.38.1"
+encoding_rs = "0.8"
+rfd = "0.18"
+windows-sys = { version = "0.101", features = [
+    "Win32_Foundation",
+    "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_Storage_Vhd",
+    "Win32_System_IO",
+    "Win32_System_Ioctl",
+    "Win32_System_WindowsProgramming",
+] }
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+strip = true
